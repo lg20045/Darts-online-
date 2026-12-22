@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><meta name="theme-color" content="#090d14"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>DARTS ONLINE — Premium</title>
+<style>
+:root{color-scheme:dark;--bg:#090d14;--panel:#111a27;--panel2:#172335;--line:#26364b;--muted:#91a1b7;--text:#f4f7fb;--orange:#ff7838;--gold:#ffc65c;--green:#32c58a;--red:#ff5967;--shadow:0 18px 50px #0007}*{box-sizing:border-box}html{background:var(--bg)}body{margin:0;background:radial-gradient(ellipse at 50% -10%,#243752 0,#111a28 34%,var(--bg) 72%);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--text);min-height:100vh;padding:env(safe-area-inset-top) 14px calc(28px + env(safe-area-inset-bottom))}.app{max-width:760px;margin:0 auto}.top{display:flex;align-items:center;justify-content:space-between;padding:15px 2px 18px}.brand{font-weight:950;letter-spacing:.07em;font-size:21px}.brand b{color:var(--orange)}.tag{font-size:10px;letter-spacing:.14em;color:#b8c5d7;border:1px solid #40516a;border-radius:30px;padding:7px 10px}.hero{display:flex;align-items:end;justify-content:space-between;margin-bottom:12px}.eyebrow{font-size:10px;letter-spacing:.2em;color:var(--orange);font-weight:800}.hero h1{font-size:27px;line-height:1.05;margin:5px 0 0;letter-spacing:-.04em}.mode-pill{border:1px solid var(--line);background:#101a28;color:#dce5f2;border-radius:12px;padding:8px 10px;font-size:12px}.scoregrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.playercard{background:linear-gradient(145deg,#192638,#101824);border:1px solid var(--line);border-radius:17px;padding:12px;min-width:0;position:relative;overflow:hidden}.playercard.active{border-color:var(--orange);box-shadow:0 0 0 1px #ff783844,inset 0 0 30px #ff78380b}.playercard.winner{border-color:var(--green)}.playername{font-size:11px;color:#aebdd0;display:flex;align-items:center;gap:7px}.dot{width:7px;height:7px;border-radius:50%;background:var(--orange)}.scorebig{font-size:clamp(34px,9vw,49px);font-weight:900;letter-spacing:-.06em;line-height:1.05;margin:6px 0}.meta{display:flex;justify-content:space-between;gap:6px;color:var(--muted);font-size:10px}.progress{height:3px;background:#28374b;border-radius:9px;margin-top:10px;overflow:hidden}.progress i{display:block;height:100%;background:linear-gradient(90deg,var(--orange),var(--gold));width:0}.layout{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;margin-top:13px}.boardpanel,.sidepanel,.section{background:linear-gradient(155deg,#141f2e,#0e1622);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow)}.boardpanel{padding:12px}.boardhead{display:flex;justify-content:space-between;align-items:center;padding:1px 3px 9px}.boardhead strong{font-size:11px;letter-spacing:.15em}.live{font-size:11px;color:var(--green);display:flex;align-items:center;gap:6px}.live:before{content:"";width:6px;height:6px;background:var(--green);border-radius:50%;box-shadow:0 0 10px var(--green)}.boardwrap{width:min(100%,520px);margin:auto;position:relative;touch-action:none}.boardwrap canvas{display:block;width:100%;height:auto;touch-action:none;filter:drop-shadow(0 10px 18px #0009);image-rendering:auto}.gesturetip{text-align:center;color:#aab8ca;font-size:12px;padding:9px 5px 1px;line-height:1.45}.gesturetip b{color:#fff}.throwstatus{margin-top:9px;display:flex;align-items:center;justify-content:space-between;gap:8px;background:#0a111b;border:1px solid #26364b;border-radius:12px;padding:9px 11px}.throwstatus span{font-size:11px;color:var(--muted)}.throwstatus strong{font-size:13px}.dartrow{display:flex;gap:7px}.dartbox{flex:1;background:#0b131e;border:1px solid #29394e;border-radius:11px;padding:8px;text-align:center;min-width:0}.dartbox small{display:block;color:var(--muted);font-size:9px;letter-spacing:.1em}.dartbox b{font-size:19px;display:block;margin-top:2px}.dartbox em{font-style:normal;color:var(--orange);font-size:10px}.actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}.btn{border:1px solid #33455d;border-radius:12px;background:#1a293b;color:#f4f7fb;padding:12px 9px;font-weight:800;font-size:12px;cursor:pointer}.btn.primary{background:linear-gradient(135deg,#ff8a45,#ff672e);border-color:#ff8a45;color:#1b100b}.btn.ghost{background:#0d1520}.btn:disabled{opacity:.35}.section{padding:13px}.sectionhead{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}.sectionhead h2{font-size:12px;letter-spacing:.12em;margin:0}.subtle{font-size:10px;color:var(--muted)}.checkout{font-size:13px;font-weight:800;color:var(--gold);line-height:1.5}.history{display:grid;gap:6px;max-height:180px;overflow:auto}.histrow{display:flex;justify-content:space-between;gap:10px;background:#0c1420;border:1px solid #223247;border-radius:9px;padding:8px 9px;font-size:11px}.histrow span{color:var(--muted)}.tabs{display:flex;gap:6px;overflow:auto}.tab{border:1px solid #2c3c51;background:#0c1420;color:#aebbd0;border-radius:9px;padding:8px 10px;font-size:11px;white-space:nowrap}.tab.active{border-color:var(--orange);color:white;background:#2a1c19}.overlay{position:fixed;inset:0;background:#03070dcc;backdrop-filter:blur(12px);z-index:10;display:flex;align-items:center;justify-content:center;padding:18px}.modal{width:min(100%,470px);max-height:90dvh;overflow:auto;background:linear-gradient(150deg,#1b2a3e,#0e1622);border:1px solid #3a4b63;border-radius:22px;padding:18px;box-shadow:0 30px 90px #000b}.modal h2{margin:0 0 5px;font-size:23px}.modal p{margin:0 0 17px;color:var(--muted);font-size:12px;line-height:1.5}.field{margin:12px 0}.field label{display:block;color:#aebdd0;font-size:10px;letter-spacing:.1em;margin-bottom:7px}.field select,.field input{width:100%;border:1px solid #34465d;border-radius:11px;background:#0c1420;color:white;padding:12px;font:inherit;font-size:14px}.modalactions{display:flex;gap:8px;margin-top:17px}.modalactions>*{flex:1}.toggleline{display:flex;align-items:center;justify-content:space-between;color:#c3cede;font-size:12px;padding:9px 0}.toggleline input{accent-color:var(--orange);width:18px;height:18px}.cricketrow{display:grid;grid-template-columns:1fr repeat(3,30px);gap:5px;align-items:center;font-size:11px;padding:6px 0;border-bottom:1px solid #25354a}.cricketrow b{text-align:center;background:#0a121d;border-radius:7px;padding:5px}.toast{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom));transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#f4f7fb;color:#101722;padding:11px 15px;border-radius:30px;font-weight:800;font-size:12px;transition:.2s;z-index:20;white-space:nowrap}.toast.show{opacity:1;transform:translate(-50%,0)}.hidden{display:none!important}.footer{text-align:center;color:#65758b;font-size:9px;line-height:1.5;padding:16px 8px}
+@media(min-width:650px){.layout{grid-template-columns:minmax(0,1.35fr) minmax(230px,.8fr);align-items:start}.scoregrid{grid-template-columns:repeat(2,minmax(0,1fr))}.boardpanel{grid-row:span 2}.hero h1{font-size:31px}.playercard{padding:14px}}
+</style></head>
+<body><main class="app">
+<header class="top"><div class="brand">DARTS <b>ONLINE</b></div><div class="tag">PREMIUM · LOCAL PLAY</div></header>
+<div class="hero"><div><div class="eyebrow">MATCH CENTER</div><h1 id="matchTitle">501 · DOUBLE OUT</h1></div><button class="mode-pill" id="settingsBtn">⚙ Spiel einstellen</button></div>
+<section class="scoregrid" id="scoregrid"></section>
+<div class="layout">
+<section class="boardpanel"><div class="boardhead"><strong>PRO TOURNAMENT BOARD</strong><span class="live" id="liveLabel">DU BIST DRAN</span></div><div class="boardwrap"><canvas id="board" width="720" height="720" aria-label="Dartscheibe"></canvas></div><div class="gesturetip" id="gesturetip"><b>Zielen:</b> Auf den gewünschten Bereich tippen, zurückziehen und loslassen. Kurzer Zug = kontrollierter Wurf.</div><div class="throwstatus"><span id="statusText">Aufnahme 1 · Dart 1 von 3</span><strong id="turnTotal">0 Punkte</strong></div><div class="dartrow"><div class="dartbox"><small>DART 1</small><b id="d0">—</b><em id="d0name">bereit</em></div><div class="dartbox"><small>DART 2</small><b id="d1">—</b><em id="d1name">bereit</em></div><div class="dartbox"><small>DART 3</small><b id="d2">—</b><em id="d2name">bereit</em></div></div><div class="actions"><button class="btn ghost" id="undoBtn">↶ Letzten Dart</button><button class="btn primary" id="newLegBtn">Neues Leg</button></div></section>
+<section class="section"><div class="sectionhead"><h2>CHECKOUT-ASSISTENT</h2><span class="subtle">PRO ROUTE</span></div><div class="checkout" id="checkout">501 · T20, T20, T20 …</div><div class="subtle" style="margin-top:6px">Empfohlener Weg zum Finish · Double-out</div></section>
+<section class="section"><div class="sectionhead"><h2>AUFNAHMEN</h2><span class="subtle" id="legLabel">LEG 1</span></div><div class="history" id="history"><div class="histrow"><span>Noch keine Würfe</span><b>—</b></div></div></section>
+<section class="section hidden" id="cricketPanel"><div class="sectionhead"><h2>CRICKET SCOREBOARD</h2><span class="subtle">15–20 · BULL</span></div><div id="cricketTable"></div></section>
+</div><div class="footer">DARTS ONLINE PREMIUM TEST · Offline spielbar auf diesem Gerät · Spielstände bleiben während dieser Sitzung erhalten</div></main>
+<div class="overlay" id="setupOverlay"><div class="modal"><div class="eyebrow">DARTS ONLINE · MATCH SETUP</div><h2>Dein nächstes Match.</h2><p>Wähle Spielmodus, Gegner und Regeln. Das Setup kannst du jederzeit über „Spiel einstellen“ öffnen.</p><div class="field"><label>SPIELMODUS</label><select id="mode"><option value="501">501 · Double Out</option><option value="301">301 · Double Out</option><option value="cricket">Cricket · Standard</option></select></div><div class="field"><label>SPIELER</label><select id="players"><option value="1">Du gegen Computer</option><option value="2">2 lokale Spieler</option><option value="3">3 lokale Spieler</option><option value="4">4 lokale Spieler</option></select></div><div class="field"><label>COMPUTER-STÄRKE</label><select id="difficulty"><option value="club">Club · entspannt</option><option value="pro" selected>Pro · ausgeglichen</option><option value="elite">Elite · anspruchsvoll</option></select></div><div class="field"><label>LEGS ZUM SIEG</label><select id="legs"><option value="1">1 Leg</option><option value="3" selected>Best of 3</option><option value="5">Best of 5</option><option value="7">Best of 7</option></select></div><label class="toggleline">Double-out aktiv <input type="checkbox" id="doubleOut" checked></label><div class="modalactions"><button class="btn ghost" id="cancelSetup">Abbrechen</button><button class="btn primary" id="startBtn">MATCH STARTEN →</button></div></div></div>
+<div class="toast" id="toast"></div>
+<script type="module">
+const CRICKET_NUMBERS = [20, 19, 18, 17, 16, 15, 25];
+const labelOf = (n, m) => n === 25 ? (m === 2 ? 'BULL' : '25') : `${m === 3 ? 'T' : m === 2 ? 'D' : ''}${n}`;
+function makeHit(number, multiplier = 1) {
+    if (number === 25) {
+        const m = multiplier === 2 ? 2 : 1;
+        return { number: 25, multiplier: m, score: m === 2 ? 50 : 25, label: m === 2 ? 'BULL' : '25' };
+    }
+    if (!Number.isInteger(number) || number < 1 || number > 20)
+        throw new RangeError('Segment muss 1–20 oder 25 sein.');
+    return { number, multiplier, score: number * multiplier, label: labelOf(number, multiplier) };
+}
+function canFinishWith(hit, rule) {
+    if (rule === 'straight')
+        return true;
+    if (rule === 'double')
+        return hit.number === 25 ? hit.multiplier === 2 : hit.multiplier === 2;
+    return hit.multiplier === 2 || hit.multiplier === 3;
+}
+function evaluateX01Dart(prior, hit, rule) { const remaining = prior - hit.score; const bust = remaining < 0 || remaining === 1 || (remaining === 0 && !canFinishWith(hit, rule)); return { remaining: bust ? prior : remaining, bust, checkout: !bust && remaining === 0 }; }
+function createX01(playerCount, options) {
+    if (!Number.isInteger(playerCount) || playerCount < 1 || playerCount > 8)
+        throw new RangeError('Spieleranzahl muss 1–8 sein.');
+    return { scores: Array(playerCount).fill(options.startScore), activePlayer: 0, dartsThrown: 0, visitDarts: [], visitStartScore: options.startScore, finished: false, winner: null, legsWon: Array(playerCount).fill(0), history: [] };
+}
+function throwX01(state, hit, options) {
+    if (state.finished)
+        throw new Error('Das Leg ist bereits beendet.');
+    const s = structuredClone(state), p = s.activePlayer, before = s.scores[p];
+    s.visitDarts.push(hit);
+    s.dartsThrown++;
+    const remaining = before - hit.score;
+    const bust = remaining < 0 || remaining === 1 || (remaining === 0 && !canFinishWith(hit, options.outRule));
+    if (bust) {
+        s.scores[p] = s.visitStartScore;
+        return closeVisit(s, true, 0);
+    }
+    s.scores[p] = remaining;
+    if (remaining === 0) {
+        s.finished = true;
+        s.winner = p;
+        s.legsWon[p]++;
+        return closeVisit(s, false, hit.score);
+    }
+    if (s.dartsThrown >= (options.dartsPerVisit ?? 3))
+        return closeVisit(s, false, before - remaining);
+    return s;
+}
+function closeVisit(s, bust, scored) {
+    s.history.push({ player: s.activePlayer, darts: [...s.visitDarts], scored: bust ? 0 : (s.visitStartScore - s.scores[s.activePlayer]), bust, remaining: s.scores[s.activePlayer] });
+    if (!s.finished)
+        s.activePlayer = (s.activePlayer + 1) % s.scores.length;
+    s.visitDarts = [];
+    s.dartsThrown = 0;
+    s.visitStartScore = s.scores[s.activePlayer];
+    return s;
+}
+function undoX01(_state, previousState) { return structuredClone(previousState); }
+const FINISHES = [];
+for (let n = 1; n <= 20; n++) {
+    FINISHES.push(makeHit(n, 1), makeHit(n, 2), makeHit(n, 3));
+}
+FINISHES.push(makeHit(25, 1), makeHit(25, 2));
+function checkoutRoutes(score, rule = 'double', limit = 3) {
+    if (!Number.isInteger(score) || score < 2 || score > 170)
+        return [];
+    const results = [];
+    const dfs = (remaining, path) => {
+        if (path.length >= limit)
+            return;
+        for (const hit of FINISHES) {
+            const next = remaining - hit.score;
+            if (next < 0 || next === 1)
+                continue;
+            const candidate = [...path, hit];
+            if (next === 0 && canFinishWith(hit, rule)) {
+                results.push({ darts: candidate, label: candidate.map(d => d.label).join(' · ') });
+                continue;
+            }
+            if (next > 1 && candidate.length < limit)
+                dfs(next, candidate);
+        }
+    };
+    dfs(score, []);
+    const rank = (r) => r.darts.length * 100 + r.darts.reduce((v, d) => v + (d.number === 20 && d.multiplier === 3 ? 0 : d.number === 19 && d.multiplier === 3 ? 2 : d.multiplier === 2 ? 5 : d.multiplier === 3 ? 8 : 15), 0);
+    return results.sort((a, b) => rank(a) - rank(b)).slice(0, 12);
+}
+const BOGEY_NUMBERS = [169, 166, 165, 163, 162, 159];
+function checkoutAdvice(score, rule = 'double') {
+    if (score > 170 || BOGEY_NUMBERS.includes(score))
+        return BOGEY_NUMBERS.includes(score) ? 'Bogey-Zahl – kein direktes Finish. Auf Setup spielen.' : 'Noch kein Finish möglich – Setup spielen.';
+    const routes = checkoutRoutes(score, rule);
+    return routes[0]?.label ?? (score === 1 ? 'Bust-Gefahr: Rest 1 vermeiden.' : 'Kein Finish mit dieser Out-Regel – auf ein Doppel stellen.');
+}
+function createCricket(playerCount = 2) {
+    if (playerCount < 2 || playerCount > 4)
+        throw new RangeError('Cricket unterstützt 2–4 Spieler.');
+    return { marks: Array.from({ length: playerCount }, () => Array(7).fill(0)), points: Array(playerCount).fill(0), activePlayer: 0, visitDarts: [], finished: false, winner: null, history: [] };
+}
+function cricketIndex(n) { return CRICKET_NUMBERS.indexOf(n); }
+function throwCricket(state, hit, mode = 'standard') {
+    if (state.finished)
+        throw new Error('Das Spiel ist beendet.');
+    const s = structuredClone(state), p = s.activePlayer, idx = cricketIndex(hit.number);
+    let pointsScored = 0;
+    if (idx >= 0) {
+        const marks = hit.number === 25 ? (hit.multiplier === 2 ? 2 : 1) : hit.multiplier;
+        for (let i = 0; i < marks; i++) {
+            if (s.marks[p][idx] < 3) {
+                s.marks[p][idx]++;
+                continue;
+            }
+            const target = mode === 'standard' ? s.marks.map((_, j) => j).filter(j => j !== p && s.marks[j][idx] < 3) : s.marks.map((_, j) => j).filter(j => j !== p && s.marks[j][idx] < 3);
+            if (target.length) {
+                if (mode === 'standard') {
+                    s.points[p] += hit.number;
+                    pointsScored += hit.number;
+                }
+                else
+                    for (const j of target) {
+                        s.points[j] += hit.number;
+                    }
+            }
+        }
+    }
+    s.visitDarts.push(hit);
+    const closed = s.marks[p].every(v => v >= 3), othersClosed = s.marks.every((m, j) => j === p || m.every(v => v >= 3));
+    if (closed && (mode === 'cut-throat' ? s.points[p] <= Math.min(...s.points.filter((_, j) => j !== p)) : s.points[p] >= Math.max(...s.points.filter((_, j) => j !== p)))) {
+        s.finished = true;
+        s.winner = p;
+    }
+    if (s.visitDarts.length === 3 || s.finished) {
+        s.history.push({ player: p, darts: [...s.visitDarts], pointsScored });
+        s.visitDarts = [];
+        if (!s.finished)
+            s.activePlayer = (p + 1) % s.marks.length;
+    }
+    return s;
+}
+function undoCricket(_state, previousState) { return structuredClone(previousState); }
+
+window.DartsEngine = { makeHit, canFinishWith, evaluateX01Dart, createX01, throwX01, checkoutAdvice, isBogeyNumber, createCricket, throwCricket, undoCricket };
+
+(()=>{'use strict';
+const $=id=>document.getElementById(id),canvas=$('board'),ctx=canvas.getContext('2d');const C=720,center=C/2,outer=326,nums=[20,1,18,4,13,6,10,15,2,17,3,19,7,16,8,11,14,9,12,5];
+canvas.width=1440;canvas.height=1440;ctx.scale(2,2);
+let cfg={mode:'501',players:1,difficulty:'pro',legs:3,doubleOut:true},names=[],scores=[],turn=0,leg=1,legsWon=[],darts=[],boardDarts=[],history=[],snapshots=[],drag=null,finished=false,cricket=null,cricketPoints=[],boardMarks=[],matchStarted=false;
+const ring={doubleOuter:outer,doubleInner:outer*.90,trebleOuter:outer*.63,trebleInner:outer*.582,outerBull:outer*.094,innerBull:outer*.037};
+function polar(r,a){return{x:center+Math.cos(a)*r,y:center+Math.sin(a)*r}}
+function wedge(r0,r1,a0,a1,fill){ctx.beginPath();ctx.arc(center,center,r1,a0,a1);ctx.arc(center,center,r0,a1,a0,true);ctx.closePath();ctx.fillStyle=fill;ctx.fill();ctx.strokeStyle='#090d12';ctx.lineWidth=2;ctx.stroke()}
+function drawDart(d){
+ const a=d.angle??-Math.PI/2, ux=Math.cos(a), uy=Math.sin(a), px=-uy, py=ux;
+ const L=58, tip=3, barrel=23, shaft=43, fin=58;
+ const X=(t)=>d.x+ux*t, Y=(t)=>d.y+uy*t;
+ ctx.save();ctx.lineCap='round';ctx.lineJoin='round';
+ // soft cast shadow on the sisal
+ ctx.strokeStyle='#0009';ctx.lineWidth=10;ctx.beginPath();ctx.moveTo(X(7)+2,Y(7)+3);ctx.lineTo(X(fin)+2,Y(fin)+3);ctx.stroke();
+ // steel point and tungsten barrel
+ let metal= d.color||'#dce4ec';
+ ctx.strokeStyle='#b8c2cc';ctx.lineWidth=2.2;ctx.beginPath();ctx.moveTo(d.x-ux*tip,d.y-uy*tip);ctx.lineTo(X(13),Y(13));ctx.stroke();
+ const grad=ctx.createLinearGradient(d.x+px*5,d.y+py*5,d.x-px*5,d.y-py*5);grad.addColorStop(0,'#f8fbff');grad.addColorStop(.35,metal);grad.addColorStop(.7,'#657487');grad.addColorStop(1,'#e7edf4');
+ ctx.strokeStyle=grad;ctx.lineWidth=7;ctx.beginPath();ctx.moveTo(X(11),Y(11));ctx.lineTo(X(barrel),Y(barrel));ctx.stroke();
+ ctx.strokeStyle='#455363';ctx.lineWidth=1;for(let t=13;t<24;t+=3){ctx.beginPath();ctx.moveTo(X(t)+px*3,Y(t)+py*3);ctx.lineTo(X(t)-px*3,Y(t)-py*3);ctx.stroke()}
+ // carbon shaft
+ ctx.strokeStyle='#161d28';ctx.lineWidth=3.3;ctx.beginPath();ctx.moveTo(X(24),Y(24));ctx.lineTo(X(shaft),Y(shaft));ctx.stroke();ctx.strokeStyle='#9eabb9';ctx.lineWidth=.8;ctx.beginPath();ctx.moveTo(X(26)+px,Y(26)+py);ctx.lineTo(X(shaft)+px,Y(shaft)+py);ctx.stroke();
+ // two broad flight vanes
+ const col=d.flight||'#ff873e';ctx.fillStyle=col;ctx.strokeStyle='#ffe0c8';ctx.lineWidth=.8;
+ for(const side of [-1,1]){ctx.beginPath();ctx.moveTo(X(shaft),Y(shaft));ctx.lineTo(X(fin)+px*side*8,Y(fin)+py*side*8);ctx.lineTo(X(fin-9)+px*side*2.5,Y(fin-9)+py*side*2.5);ctx.closePath();ctx.fill();ctx.stroke()}
+ ctx.restore();
+}
+function drawBoard(){ctx.clearRect(0,0,C,C);ctx.save();ctx.shadowColor='#000b';ctx.shadowBlur=22;ctx.fillStyle='#05080c';ctx.beginPath();ctx.arc(center,center,outer+28,0,Math.PI*2);ctx.fill();ctx.restore();
+// outer surround and number ring
+ctx.beginPath();ctx.arc(center,center,outer+20,0,Math.PI*2);ctx.fillStyle='#111923';ctx.fill();ctx.strokeStyle='#657080';ctx.lineWidth=4;ctx.stroke();
+for(let i=0;i<20;i++){let mid=-Math.PI/2+i*Math.PI/10,a0=mid-Math.PI/20,a1=mid+Math.PI/20;wedge(outer*.045,ring.doubleInner,a0,a1,i%2?'#e7e1d4':'#202b36');wedge(ring.doubleInner,outer,a0,a1,i%2?'#c73c3c':'#16865b');wedge(ring.trebleInner,ring.trebleOuter,a0,a1,i%2?'#c73c3c':'#16865b');wedge(ring.outerBull,ring.trebleInner,a0,a1,i%2?'#e7e1d4':'#202b36');}
+// bull and wires
+ctx.beginPath();ctx.arc(center,center,ring.outerBull,0,Math.PI*2);ctx.fillStyle='#16865b';ctx.fill();ctx.strokeStyle='#c1c8cc';ctx.lineWidth=3;ctx.stroke();ctx.beginPath();ctx.arc(center,center,ring.innerBull,0,Math.PI*2);ctx.fillStyle='#c43c3c';ctx.fill();ctx.stroke();
+ctx.strokeStyle='#c6cbd0';ctx.lineWidth=2.2;[outer,ring.doubleInner,ring.trebleOuter,ring.trebleInner,ring.outerBull,ring.innerBull].forEach(r=>{ctx.beginPath();ctx.arc(center,center,r,0,Math.PI*2);ctx.stroke()});
+for(let i=0;i<20;i++){let a=-Math.PI/2+i*Math.PI/10;let p1=polar(ring.outerBull,a),p2=polar(outer,a);ctx.beginPath();ctx.moveTo(p1.x,p1.y);ctx.lineTo(p2.x,p2.y);ctx.stroke()}
+// number labels
+ctx.fillStyle='#f6f2e8';ctx.font='800 28px system-ui';ctx.textAlign='center';ctx.textBaseline='middle';nums.forEach((n,i)=>{let p=polar(outer+1,-Math.PI/2+i*Math.PI/10);ctx.fillText(n,p.x,p.y)});
+// marks from cricket
+if(cfg.mode==='cricket'&&cricket){for(let p=0;p<names.length;p++){for(let [idx,n] of [20,19,18,17,16,15,25].entries()){let marks=cricket[p][n]||0;if(marks){let a=n===25?0:(nums.indexOf(n)>=0?-Math.PI/2+nums.indexOf(n)*Math.PI/10:0),r=n===25?outer*.08:outer*.36;let q=polar(r,a);ctx.strokeStyle=p===0?'#ff8b45':'#63b5ff';ctx.lineWidth=5;for(let m=0;m<Math.min(3,marks);m++){ctx.beginPath();if(m===0){ctx.moveTo(q.x-9,q.y-9);ctx.lineTo(q.x+9,q.y+9)}else if(m===1){ctx.moveTo(q.x+9,q.y-9);ctx.lineTo(q.x-9,q.y+9)}else{ctx.moveTo(q.x-12,q.y);ctx.lineTo(q.x+12,q.y)}ctx.stroke()}}}}}
+// Visible embedded darts: steel tip, textured barrel, shaft and flights
+for(const d of boardDarts) drawDart(d);
+for(let i=0;i<darts.length;i++){let d=darts[i];if(!boardDarts.some(q=>q.id===d.id))drawDart(d)}
+if(drag){ctx.strokeStyle='#ffcb62';ctx.lineWidth=5;ctx.setLineDash([9,7]);ctx.beginPath();ctx.moveTo(drag.x,drag.y);ctx.lineTo(drag.px,drag.py);ctx.stroke();ctx.setLineDash([]);ctx.fillStyle='#ffcb62';ctx.beginPath();ctx.arc(drag.x,drag.y,9,0,Math.PI*2);ctx.fill();let power=Math.min(100,Math.round(Math.hypot(drag.px-drag.x,drag.py-drag.y)/1.8));ctx.fillStyle='#fff';ctx.font='bold 17px system-ui';ctx.fillText(power+'%',center,center+outer+56)}
+ctx.restore()}
+function scoreAt(x,y){let dx=x-center,dy=y-center,r=Math.hypot(dx,dy);if(r>outer)return{score:0,label:'MISS'};if(r<=ring.innerBull)return{score:50,label:'BULL'};if(r<=ring.outerBull)return{score:25,label:'25'};let a=Math.atan2(dy,dx)+Math.PI/2;if(a<0)a+=Math.PI*2;let idx=Math.floor((a+Math.PI/20)/(Math.PI/10))%20,n=nums[idx];if(r>=ring.doubleInner)return{score:n*2,label:'D'+n,mult:2,n};if(r>=ring.trebleInner&&r<=ring.trebleOuter)return{score:n*3,label:'T'+n,mult:3,n};return{score:n,label:String(n),mult:1,n}}
+function coords(e){let b=canvas.getBoundingClientRect();return{x:(e.clientX-b.left)*C/b.width,y:(e.clientY-b.top)*C/b.height}}
+function down(e){if(!matchStarted||finished||turn>0&&cfg.players===1||darts.length>=3)return;e.preventDefault();let p=coords(e);if(Math.hypot(p.x-center,p.y-center)>outer+20)return;drag={...p,px:p.x,py:p.y};canvas.setPointerCapture?.(e.pointerId);drawBoard()}
+function move(e){if(!drag)return;e.preventDefault();let p=coords(e);drag.px=p.x;drag.py=p.y;drawBoard()}
+function up(e){if(!drag)return;e.preventDefault();let d=drag;drag=null;let dx=d.x-d.px,dy=d.y-d.py,dist=Math.hypot(dx,dy),power=Math.max(0,Math.min(1,dist/150));let deviation=(1-power)*34+4;let angle=Math.atan2(dy,dx);let bias=Math.min(12,dist*.035);let x=d.x+Math.cos(angle)*bias+(Math.random()-.5)*deviation,y=d.y+Math.sin(angle)*bias+(Math.random()-.5)*deviation;let hit=scoreAt(x,y);saveSnapshot();if(cfg.mode==='cricket')applyCricket(hit);else applyX01(hit);drawBoard()}
+function saveSnapshot(){snapshots.push(JSON.stringify({scores,turn,darts,boardDarts,history,finished,cricket,cricketPoints,legsWon,leg}));if(snapshots.length>40)snapshots.shift()}
+function applyX01(hit){let p=turn,prior=scores[p];let normalized=hit.n?DartsEngine.makeHit(hit.n,hit.mult||1):hit.label==='BULL'?DartsEngine.makeHit(25,2):hit.label==='25'?DartsEngine.makeHit(25,1):{number:0,multiplier:1,score:0,label:'MISS'};let result=DartsEngine.evaluateX01Dart(prior,normalized,cfg.doubleOut?'double':'straight');darts.push({...hit,bust:result.bust});scores[p]=result.remaining;showHit(hit);if(result.bust){$('gesturetip').innerHTML='<b style="color:var(--red)">BUST.</b> Die Aufnahme zählt nicht. Der Rest bleibt bei '+prior+'.';endVisit(true);return}if(result.checkout){finishLeg(p);return}if(darts.length===3)endVisit(false);else updateUI()}let lastLanding=null,coordsFromLast=null;
+// Wrap pointer release to preserve actual dart landing location
+const originalUp=up;
+function upWrapped(e){if(!drag)return;let d=drag;let dx=d.x-d.px,dy=d.y-d.py,dist=Math.hypot(dx,dy),power=Math.max(0,Math.min(1,dist/150)),deviation=(1-power)*34+4,angle=Math.atan2(dy,dx),bias=Math.min(12,dist*.035);lastLanding={x:d.x+Math.cos(angle)*bias+(Math.random()-.5)*deviation,y:d.y+Math.sin(angle)*bias+(Math.random()-.5)*deviation};drag=null;e.preventDefault();let hit=scoreAt(lastLanding.x,lastLanding.y);saveSnapshot();boardDarts.push({id:Date.now()+Math.random(),x:lastLanding.x,y:lastLanding.y,angle:Math.random()*Math.PI*2,color:['#e4eaf2','#d7b46a','#b9d5e8'][darts.length%3],flight:['#ff873e','#43b8ff','#e8edf5'][darts.length%3]});if(cfg.mode==='cricket')applyCricket(hit);else applyX01(hit);drawBoard()}
+function showHit(hit){$('gesturetip').innerHTML='<b>'+hit.label+' · '+hit.score+'</b> Punkte. '+(hit.score===0?'Knapp vorbei.':'Sauberer Treffer.');}
+function endVisit(bust){let p=turn;if(bust)scores[p]=JSON.parse(snapshots[snapshots.length-1]).scores[p];let sum=bust?0:darts.reduce((a,d)=>a+d.score,0);history.unshift({name:names[p],items:darts.map(d=>d.label).join(' · '),sum,bust});darts=[];turn=(turn+1)%names.length;updateUI();if(cfg.players===1&&turn===1&&!finished)setTimeout(cpuTurn,650);}
+function finishLeg(p){legsWon[p]=(legsWon[p]||0)+1;history.unshift({name:names[p],items:'CHECKOUT',sum:'LEG GEWONNEN',bust:false});finished=true;$('gesturetip').innerHTML='<b style="color:var(--green)">GAME SHOT!</b> '+names[p]+' gewinnt das Leg.';updateUI();$('newLegBtn').textContent=legsWon[p]>=Math.ceil((Number($('legs').value)||3)/2)?'Neues Match':'Nächstes Leg';}
+function cpuTurn(){if(finished||cfg.players!==1||turn!==1)return;let before=scores[1],vals=[];for(let i=0;i<3;i++){let max=cfg.difficulty==='club'?40:cfg.difficulty==='elite'?100:70;let v=Math.random()<.08?0:Math.min(60,Math.max(1,Math.round((Math.random()**(cfg.difficulty==='elite'?1.5:2))*max)));vals.push(v)}if(cfg.mode==='cricket'){for(let i=0;i<3;i++){let n=[15,16,17,18,19,20,25][Math.floor(Math.random()*7)],marks=vals[i]>45?3:vals[i]>25?2:1;for(let k=0;k<marks;k++){if(cricket[1][n]<3)cricket[1][n]++;else if(cricket[0][n]<3)cricketPoints[1]+=n}}history.unshift({name:names[1],items:vals.join(' · '),sum:'Cricket · '+cricketPoints[1]+' PTS',bust:false});let closed=[20,19,18,17,16,15,25].every(v=>cricket[1][v]>=3);if(closed&&cricketPoints[1]>=cricketPoints[0]){finishLeg(1);return}}else{let total=vals.reduce((a,b)=>a+b,0);if(before-total<0||before-total===1||before-total===0&&cfg.doubleOut)total=0;scores[1]-=total;history.unshift({name:names[1],items:vals.join(' · '),sum:total,bust:total===0&&vals.some(v=>v>0)})}turn=0;updateUI();toast('Computer: Aufnahme beendet')}
+function applyCricket(hit){let n=hit.n||(hit.score===50||hit.score===25?25:null);if(!n||![15,16,17,18,19,20,25].includes(n)){darts.push({...hit,x:lastLanding.x,y:lastLanding.y});showHit(hit);if(darts.length===3)endCricketVisit();else updateUI();return}let marks=hit.score===50?2:hit.score===25?1:(hit.mult||1);let p=turn,other=1-p;for(let k=0;k<marks;k++){if((cricket[p][n]||0)<3){cricket[p][n]=(cricket[p][n]||0)+1}else if((cricket[other][n]||0)<3){cricketPoints[p]+=n}}darts.push({...hit,x:lastLanding.x,y:lastLanding.y});showHit(hit);renderCricket();let closed=[20,19,18,17,16,15,25].every(v=>(cricket[p][v]||0)>=3);let otherClosed=[20,19,18,17,16,15,25].every(v=>(cricket[other][v]||0)>=3);if(closed&&cricketPoints[p]>=cricketPoints[other]){finishLeg(p);return}if(darts.length===3)endCricketVisit();else updateUI()}
+function endCricketVisit(){history.unshift({name:names[turn],items:darts.map(d=>d.label).join(' · '),sum:'Cricket · '+cricketPoints[turn]+' PTS',bust:false});darts=[];turn=(turn+1)%names.length;updateUI();if(cfg.players===1&&turn===1)setTimeout(cpuTurn,650)}
+function renderCricket(){if(!cricket)return;$('cricketPanel').classList.remove('hidden');$('cricketTable').innerHTML='<div class="cricketrow"><b>NUMBER</b><b>YOU</b><b>CPU</b><b>PTS</b></div>'+[20,19,18,17,16,15,25].map(n=>`<div class="cricketrow"><span>${n===25?'BULL':n}</span><b>${'✕'.repeat(Math.min(3,cricket[0][n]||0))||'·'}</b><b>${'✕'.repeat(Math.min(3,cricket[1]?.[n]||0))||'·'}</b><b>${(cricket[0][n]||0)>=3?'✓':''}</b></div>`).join('')+'<div class="subtle">Punkte: '+cricketPoints[0]+' : '+cricketPoints[1]+'</div>'}
+function checkout(n){return DartsEngine.checkoutAdvice(n,cfg.doubleOut?'double':'straight')}function updateUI(){ $('matchTitle').textContent=cfg.mode==='cricket'?'CRICKET':cfg.mode+' · '+(cfg.doubleOut?'DOUBLE OUT':'STRAIGHT OUT');$('scoregrid').innerHTML=names.map((name,i)=>{let val=cfg.mode==='cricket'?'CRICKET':scores[i];let avg=history.filter(h=>h.name===name&&typeof h.sum==='number').slice(0,3);let rate=avg.length?Math.round(avg.reduce((a,h)=>a+h.sum,0)/avg.length):0;return `<div class="playercard ${turn===i&&!finished?'active':''} ${finished&&legsWon[i]>0?'winner':''}"><div class="playername"><i class="dot"></i>${name.toUpperCase()} ${turn===i&&!finished?'· AM ZUG':''}</div><div class="scorebig">${val}</div><div class="meta"><span>LEGS ${legsWon[i]||0}</span><span>${cfg.mode==='cricket'?'MARKS':('Ø '+rate+' / AUFNAHME')}</span></div><div class="progress"><i style="width:${cfg.mode==='cricket'?0:Math.max(0,Math.min(100,(1-scores[i]/(Number(cfg.mode)||501))*100))}%"></i></div></div>`}).join('');$('liveLabel').textContent=finished?'LEG BEENDET':names[turn].toUpperCase()+' AM ZUG';$('statusText').textContent='Aufnahme '+(Math.floor(history.length/names.length)+1)+' · Dart '+(darts.length+1)+' von 3';$('turnTotal').textContent=darts.reduce((a,d)=>a+d.score,0)+' PUNKTE';for(let i=0;i<3;i++){$('d'+i).textContent=darts[i]?.score??'—';$('d'+i+'name').textContent=darts[i]?.label??'bereit'}$('history').innerHTML=history.slice(0,7).map(h=>`<div class="histrow"><div><b>${h.name}</b><br><span>${h.items}${h.bust?' · BUST':''}</span></div><b>${h.sum}</b></div>`).join('')||'<div class="histrow"><span>Noch keine Würfe</span><b>—</b></div>';$('checkout').textContent=cfg.mode==='cricket'?'Schließe 15–20 und Bull. Wer alle schließt und mehr Punkte hat, gewinnt.':checkout(scores[turn]||501);$('legLabel').textContent='LEG '+leg;if(cfg.mode==='cricket')renderCricket();else $('cricketPanel').classList.add('hidden');$('undoBtn').disabled=!snapshots.length;drawBoard()}
+function resetLeg(){scores=names.map(()=>Number(cfg.mode)||501);turn=0;darts=[];boardDarts=[];history=[];snapshots=[];finished=false;cricket=cfg.mode==='cricket'?names.map(()=>({15:0,16:0,17:0,18:0,19:0,20:0,25:0})):null;cricketPoints=names.map(()=>0);$('newLegBtn').textContent='Neues Leg';$('gesturetip').innerHTML='<b>Zielen:</b> Auf den gewünschten Bereich tippen, zurückziehen und loslassen. Kurzer Zug = kontrollierter Wurf.';matchStarted=true;updateUI()}
+function startMatch(){cfg.mode=$('mode').value;cfg.players=cfg.mode==='cricket'?2:Number($('players').value);if(cfg.mode==='cricket')$('players').value='2';cfg.difficulty=$('difficulty').value;cfg.doubleOut=$('doubleOut').checked;cfg.legs=Number($('legs').value);names=cfg.players===1?['DU','COMPUTER']:Array.from({length:cfg.players},(_,i)=>'SPIELER '+(i+1));legsWon=names.map(()=>0);leg=1;resetLeg();$('setupOverlay').classList.add('hidden');$('newLegBtn').textContent='Neues Leg'}
+function undo(){if(!snapshots.length)return;let s=JSON.parse(snapshots.pop());scores=s.scores;turn=s.turn;darts=s.darts;boardDarts=s.boardDarts||[];history=s.history;finished=s.finished;cricket=s.cricket;cricketPoints=s.cricketPoints||cricketPoints;legsWon=s.legsWon;leg=s.leg;updateUI();toast('Letzter Dart zurückgenommen')}
+function toast(msg){let t=$('toast');t.textContent=msg;t.classList.add('show');clearTimeout(toast.timer);toast.timer=setTimeout(()=>t.classList.remove('show'),1700)}
+canvas.addEventListener('pointerdown',down);canvas.addEventListener('pointermove',move);canvas.addEventListener('pointerup',upWrapped);canvas.addEventListener('pointercancel',()=>{drag=null;drawBoard()});$('startBtn').onclick=startMatch;$('settingsBtn').onclick=()=>$('setupOverlay').classList.remove('hidden');$('cancelSetup').onclick=()=>$('setupOverlay').classList.add('hidden');$('undoBtn').onclick=undo;$('newLegBtn').onclick=()=>{if(finished){leg++;resetLeg()}else if(confirm('Aktuelles Leg wirklich zurücksetzen?'))resetLeg()};$('players').onchange=()=>{$('doubleOut').disabled=$('mode').value==='cricket'};$('mode').onchange=()=>{$('doubleOut').disabled=$('mode').value==='cricket'};
+// Initial setup view and board preview
+names=['DU','COMPUTER'];scores=[501,501];legsWon=[0,0];drawBoard();updateUI();
+})();
+</script></body></html>
